@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=srtrust
+Comment=Fix subtitles and manage audio tracks
+Exec=srtrust %f
+Icon=srtrust
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+MimeType=application/x-subrip;
+StartupWMClass=srtrust
