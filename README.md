@@ -18,8 +18,10 @@ Audio features need `ffmpeg` and `ffprobe` in `PATH`. Subtitle features need not
 ## Build
 
 ```bash
-make release    # target/release/srtrust
-make install    # to ~/.local, with a menu entry
+make build      # target/release/srtrust
+make install    # build and install to ~/.local, with a menu entry
+make uninstall  # remove it again
+make check      # formatting, clippy and tests, as in CI
 make help       # all commands
 ```
 
