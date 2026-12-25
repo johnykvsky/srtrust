@@ -2,6 +2,12 @@
 
 Fix `.srt` subtitles and manage audio tracks in video files, in a window or from the command line.
 
+[![CI](https://github.com/johnykvsky/srtrust/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/johnykvsky/srtrust/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Rust 1.96+](https://img.shields.io/badge/rust-1.96%2B-orange)
+![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey)
+![GUI: egui](https://img.shields.io/badge/GUI-egui-blue)
+
 ![Screenshot](srtrust.png)
 
 - **Subtitles:** shift timings, convert and detect frame rates, detect encodings and convert to UTF-8
