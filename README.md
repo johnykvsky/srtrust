@@ -15,6 +15,17 @@ Fix `.srt` subtitles and manage audio tracks in video files, in a window or from
 
 Audio features need `ffmpeg` and `ffprobe` in `PATH`. Subtitle features need nothing else.
 
+## Download
+
+[Releases](https://github.com/johnykvsky/srtrust/releases) have a build for x86-64, made on Ubuntu
+24.04: it needs glibc 2.39 or newer, and OpenGL for the window. To install it for the current user,
+with `~/.local/bin` in your `PATH`:
+
+```bash
+tar -xzf srtrust-*-linux-x86_64.tar.gz -C ~/.local --strip-components=1
+update-desktop-database ~/.local/share/applications
+```
+
 ## Build
 
 ```bash
