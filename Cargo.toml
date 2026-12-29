@@ -2,6 +2,8 @@
 name = "srtrust"
 version = "0.1.1"
 edition = "2024"
+# What parlance needs, which eframe uses for system fonts. CI checks that this version still builds.
+rust-version = "1.96"
 
 [dependencies]
 clap = { version = "4.6.10", features = ["derive"] }
